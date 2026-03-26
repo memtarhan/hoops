@@ -1,0 +1,45 @@
+{
+   "info":{
+      "name":"Alperen Sengun",
+      "number":"#28",
+      "position":"Center",
+      "player_id":"4871144",
+      "headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871144",
+      "team_name":"Houston Rockets",
+      "team_logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/hou"
+   },
+   "details":{
+      "height":"6\\' 11\"",
+      "weight":"243 lbs",
+      "birthdate":"7/25/2002",
+      "age":23,
+      "draft_info":"2021: Rd 1, Pk 16 (OKC)",
+      "status":"Active",
+      "experience":"4th Season"
+   },
+   "stats":{
+      "title":"2025-26 REGULAR SEASON STATS",
+      "stats":[
+         {
+            "label":"PTS",
+            "value":"21.6",
+            "position":"27th"
+         },
+         {
+            "label":"REB",
+            "value":"9.2",
+            "position":"11th"
+         },
+         {
+            "label":"AST",
+            "value":"6.4",
+            "position":"18th"
+         },
+         {
+            "label":"FG%",
+            "value":"50.8",
+            "position":"36th"
+         }
+      ]
+   }
+}

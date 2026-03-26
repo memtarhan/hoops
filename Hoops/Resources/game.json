@@ -1,0 +1,209 @@
+{
+   "game_leaders":[
+      {
+         "description":"Points",
+         "players":[
+            {
+               "name":"K. Durant",
+               "player_id":"3202",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3202",
+               "stat_value":"32",
+               "player_number":"#7",
+               "stat_details":"10/25 FG, 10/12 FT"
+            },
+            {
+               "name":"L. Markkanen",
+               "player_id":"4066336",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4066336",
+               "stat_value":"29",
+               "player_number":"#23",
+               "stat_details":"9/17 FG, 9/11 FT"
+            }
+         ]
+      },
+      {
+         "description":"Rebounds",
+         "players":[
+            {
+               "name":"K. Durant",
+               "player_id":"3202",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3202",
+               "stat_value":"9",
+               "player_number":"#7",
+               "stat_details":"9 DREB, 0 OREB"
+            },
+            {
+               "name":"J. Nurkic",
+               "player_id":"3102530",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3102530",
+               "stat_value":"9",
+               "player_number":"#30",
+               "stat_details":"7 DREB, 2 OREB"
+            }
+         ]
+      },
+      {
+         "description":"Assists",
+         "players":[
+            {
+               "name":"A. Sengun",
+               "player_id":"4871144",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871144",
+               "stat_value":"14",
+               "player_number":"#28",
+               "stat_details":"3 TO, 38 MIN"
+            },
+            {
+               "name":"K. George",
+               "player_id":"4433627",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4433627",
+               "stat_value":"8",
+               "player_number":"#3",
+               "stat_details":"6 TO, 37 MIN"
+            }
+         ]
+      }
+   ],
+   "team_stats":{
+      "away_team":{
+         "name":"HOU",
+         "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/hou",
+         "color":"CE1141"
+      },
+      "home_team":{
+         "name":"UTAH",
+         "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/utah",
+         "color":"002B5C"
+      },
+      "stats":[
+         {
+            "description":"Field Goal %",
+            "type":"percentage",
+            "away_team":{
+               "percentage":44,
+               "made_attempts":41,
+               "total_attempts":93
+            },
+            "home_team":{
+               "percentage":50,
+               "made_attempts":45,
+               "total_attempts":90
+            }
+         },
+         {
+            "description":"Three Point %",
+            "type":"percentage",
+            "away_team":{
+               "percentage":29,
+               "made_attempts":10,
+               "total_attempts":34
+            },
+            "home_team":{
+               "percentage":40,
+               "made_attempts":14,
+               "total_attempts":35
+            }
+         },
+         {
+            "description":"Free Throw %",
+            "type":"percentage",
+            "away_team":{
+               "percentage":80,
+               "made_attempts":33,
+               "total_attempts":41
+            },
+            "home_team":{
+               "percentage":76,
+               "made_attempts":29,
+               "total_attempts":38
+            }
+         },
+         {
+            "description":"Turnovers",
+            "type":"total",
+            "away_team":{
+               "total":13.0,
+               "percentage":50
+            },
+            "home_team":{
+               "total":13.0,
+               "percentage":50
+            }
+         },
+         {
+            "description":"Rebounds",
+            "type":"total",
+            "away_team":{
+               "total":46.0,
+               "percentage":47
+            },
+            "home_team":{
+               "total":50.0,
+               "percentage":53
+            }
+         },
+         {
+            "description":"Largest Lead",
+            "type":"total",
+            "away_team":{
+               "total":4.0,
+               "percentage":16
+            },
+            "home_team":{
+               "total":21.0,
+               "percentage":84
+            }
+         }
+      ]
+   },
+   "game_information":{
+      "away_team":{
+         "id":"hou",
+         "team_name":"Houston Rockets",
+         "team_short_name":"Rockets",
+         "team_indicator":"HOU",
+         "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/hou",
+         "total_wins":13,
+         "total_losses":5,
+         "away_wins":8,
+         "away_losses":3,
+         "total_score":125
+      },
+      "home_team":{
+         "id":"utah",
+         "team_name":"Utah Jazz",
+         "team_short_name":"Jazz",
+         "team_indicator":"UTAH",
+         "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/utah",
+         "total_wins":7,
+         "total_losses":13,
+         "home_wins":6,
+         "home_losses":6,
+         "total_score":133
+      },
+      "scoreboard":{
+         "status":"Final",
+         "away_team":{
+            "total_score":125,
+            "periods":[
+               32,
+               25,
+               32,
+               36
+            ],
+            "indicator":"HOU"
+         },
+         "home_team":{
+            "total_score":133,
+            "periods":[
+               31,
+               37,
+               30,
+               35
+            ],
+            "indicator":"UTAH"
+         }
+      },
+      "title":"ROCKETS - JAZZ"
+   }
+}

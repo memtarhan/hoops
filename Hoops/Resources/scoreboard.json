@@ -1,0 +1,515 @@
+{
+   "scoreboard":[
+      {
+         "winner":"home",
+         "game_id":"401810443",
+         "away":{
+            "team":{
+               "full_name":"New Orleans Pelicans",
+               "short_name":"Pelicans",
+               "short_name_id":"no",
+               "long_name_id":"new-orleans-pelicans",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/no"
+            },
+            "record":{
+               "total_wins":10,
+               "total_losses":34,
+               "away_wins":3,
+               "away_losses":16
+            },
+            "scores_per_periods":[
+               33,
+               33,
+               27,
+               26
+            ],
+            "total_score":119
+         },
+         "home":{
+            "team":{
+               "full_name":"Indiana Pacers",
+               "short_name":"Pacers",
+               "short_name_id":"ind",
+               "long_name_id":"indiana-pacers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/ind"
+            },
+            "record":{
+               "total_wins":10,
+               "total_losses":32,
+               "home_wins":8,
+               "home_losses":16
+            },
+            "scores_per_periods":[
+               31,
+               42,
+               29,
+               25
+            ],
+            "total_score":127
+         },
+         "performers":[
+            {
+               "player_id":"4395628",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4395628",
+               "player_name":"Z. Williamson",
+               "player_description":" #1 - NO",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"27"
+                  },
+                  {
+                     "description":"REB",
+                     "value":"6"
+                  },
+                  {
+                     "description":"AST",
+                     "value":"7"
+                  }
+               ]
+            },
+            {
+               "player_id":"4065731",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4065731",
+               "player_name":"J. Huff",
+               "player_description":" #32 - IND",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"29"
+                  },
+                  {
+                     "description":"REB",
+                     "value":"9"
+                  }
+               ]
+            }
+         ],
+         "location":{
+            "venue":"Gainbridge Fieldhouse",
+            "location":"Indianapolis, IN"
+         }
+      },
+      {
+         "winner":"away",
+         "game_id":"401810444",
+         "away":{
+            "team":{
+               "full_name":"Cleveland Cavaliers",
+               "short_name":"Cavaliers",
+               "short_name_id":"cle",
+               "long_name_id":"cleveland-cavaliers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/cle"
+            },
+            "record":{
+               "total_wins":24,
+               "total_losses":19,
+               "away_wins":10,
+               "away_losses":9
+            },
+            "scores_per_periods":[
+               31,
+               24,
+               29,
+               33
+            ],
+            "total_score":117
+         },
+         "home":{
+            "team":{
+               "full_name":"Philadelphia 76ers",
+               "short_name":"76ers",
+               "short_name_id":"phi",
+               "long_name_id":"philadelphia-76ers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phi"
+            },
+            "record":{
+               "total_wins":22,
+               "total_losses":18,
+               "home_wins":10,
+               "home_losses":11
+            },
+            "scores_per_periods":[
+               31,
+               31,
+               29,
+               24
+            ],
+            "total_score":115
+         },
+         "performers":[
+            {
+               "player_id":"4683747",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4683747",
+               "player_name":"J. Tyson",
+               "player_description":" #20 - CLE",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"39"
+                  }
+               ]
+            },
+            {
+               "player_id":"3059318",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3059318",
+               "player_name":"J. Embiid",
+               "player_description":" #21 - PHI",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"33"
+                  }
+               ]
+            }
+         ],
+         "location":{
+            "venue":"Xfinity Mobile Arena",
+            "location":"Philadelphia, PA"
+         }
+      },
+      {
+         "winner":"home",
+         "game_id":"401810442",
+         "away":{
+            "team":{
+               "full_name":"Chicago Bulls",
+               "short_name":"Bulls",
+               "short_name_id":"chi",
+               "long_name_id":"chicago-bulls",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/chi"
+            },
+            "record":{
+               "total_wins":19,
+               "total_losses":22,
+               "away_wins":7,
+               "away_losses":13
+            },
+            "scores_per_periods":[
+               23,
+               17,
+               32,
+               37
+            ],
+            "total_score":109
+         },
+         "home":{
+            "team":{
+               "full_name":"Brooklyn Nets",
+               "short_name":"Nets",
+               "short_name_id":"bkn",
+               "long_name_id":"brooklyn-nets",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/bkn"
+            },
+            "record":{
+               "total_wins":12,
+               "total_losses":27,
+               "home_wins":6,
+               "home_losses":15
+            },
+            "scores_per_periods":[
+               27,
+               30,
+               32,
+               23
+            ],
+            "total_score":112
+         },
+         "performers":[
+            {
+               "player_id":"6478",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/6478",
+               "player_name":"N. Vucevic",
+               "player_description":" #9 - CHI",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"19"
+                  },
+                  {
+                     "description":"REB",
+                     "value":"6"
+                  }
+               ]
+            },
+            {
+               "player_id":"4278104",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4278104",
+               "player_name":"M. Porter Jr.",
+               "player_description":" #17 - BKN",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"26"
+                  },
+                  {
+                     "description":"REB",
+                     "value":"7"
+                  }
+               ]
+            }
+         ],
+         "location":{
+            "venue":"Barclays Center",
+            "location":"Brooklyn, NY"
+         }
+      },
+      {
+         "winner":"away",
+         "game_id":"401810445",
+         "away":{
+            "team":{
+               "full_name":"LA Clippers",
+               "short_name":"Clippers",
+               "short_name_id":"lac",
+               "long_name_id":"la-clippers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/lac"
+            },
+            "record":{
+               "total_wins":18,
+               "total_losses":23,
+               "away_wins":7,
+               "away_losses":14
+            },
+            "scores_per_periods":[
+               24,
+               28,
+               26,
+               31,
+               12
+            ],
+            "total_score":121
+         },
+         "home":{
+            "team":{
+               "full_name":"Toronto Raptors",
+               "short_name":"Raptors",
+               "short_name_id":"tor",
+               "long_name_id":"toronto-raptors",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/tor"
+            },
+            "record":{
+               "total_wins":25,
+               "total_losses":18,
+               "home_wins":13,
+               "home_losses":10
+            },
+            "scores_per_periods":[
+               32,
+               29,
+               28,
+               20,
+               8
+            ],
+            "total_score":117
+         },
+         "performers":[
+            {
+               "player_id":"3992",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3992",
+               "player_name":"J. Harden",
+               "player_description":" #1 - LAC",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"31"
+                  },
+                  {
+                     "description":"AST",
+                     "value":"10"
+                  }
+               ]
+            },
+            {
+               "player_id":"4433134",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4433134",
+               "player_name":"S. Barnes",
+               "player_description":" #4 - TOR",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"24"
+                  },
+                  {
+                     "description":"REB",
+                     "value":"7"
+                  },
+                  {
+                     "description":"AST",
+                     "value":"6"
+                  }
+               ]
+            }
+         ],
+         "location":{
+            "venue":"Scotiabank Arena",
+            "location":"Toronto, ON"
+         }
+      },
+      {
+         "winner":"home",
+         "game_id":"401810446",
+         "away":{
+            "team":{
+               "full_name":"Minnesota Timberwolves",
+               "short_name":"Timberwolves",
+               "short_name_id":"min",
+               "long_name_id":"minnesota-timberwolves",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/min"
+            },
+            "record":{
+               "total_wins":27,
+               "total_losses":15,
+               "away_wins":12,
+               "away_losses":9
+            },
+            "scores_per_periods":[
+               34,
+               21,
+               27,
+               23
+            ],
+            "total_score":105
+         },
+         "home":{
+            "team":{
+               "full_name":"Houston Rockets",
+               "short_name":"Rockets",
+               "short_name_id":"hou",
+               "long_name_id":"houston-rockets",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/hou"
+            },
+            "record":{
+               "total_wins":24,
+               "total_losses":15,
+               "home_wins":13,
+               "home_losses":3
+            },
+            "scores_per_periods":[
+               29,
+               24,
+               28,
+               29
+            ],
+            "total_score":110
+         },
+         "performers":[
+            {
+               "player_id":"3064514",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3064514",
+               "player_name":"J. Randle",
+               "player_description":" #30 - MIN",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"39"
+                  }
+               ]
+            },
+            {
+               "player_id":"3202",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3202",
+               "player_name":"K. Durant",
+               "player_description":" #7 - HOU",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"39"
+                  },
+                  {
+                     "description":"AST",
+                     "value":"7"
+                  }
+               ]
+            }
+         ],
+         "location":{
+            "venue":"Toyota Center (Houston)",
+            "location":"Houston, TX"
+         }
+      },
+      {
+         "winner":"home",
+         "game_id":"401810447",
+         "away":{
+            "team":{
+               "full_name":"Washington Wizards",
+               "short_name":"Wizards",
+               "short_name_id":"wsh",
+               "long_name_id":"washington-wizards",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/wsh"
+            },
+            "record":{
+               "total_wins":10,
+               "total_losses":30,
+               "away_wins":4,
+               "away_losses":17
+            },
+            "scores_per_periods":[
+               22,
+               39,
+               23,
+               31
+            ],
+            "total_score":115
+         },
+         "home":{
+            "team":{
+               "full_name":"Sacramento Kings",
+               "short_name":"Kings",
+               "short_name_id":"sac",
+               "long_name_id":"sacramento-kings",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/sac"
+            },
+            "record":{
+               "total_wins":12,
+               "total_losses":30,
+               "home_wins":9,
+               "home_losses":13
+            },
+            "scores_per_periods":[
+               41,
+               26,
+               34,
+               27
+            ],
+            "total_score":128
+         },
+         "performers":[
+            {
+               "player_id":"5160992",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/5160992",
+               "player_name":"A. Sarr",
+               "player_description":" #20 - WSH",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"19"
+                  }
+               ]
+            },
+            {
+               "player_id":"3468",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3468",
+               "player_name":"R. Westbrook",
+               "player_description":" #18 - SAC",
+               "stats":[
+                  {
+                     "description":"PTS",
+                     "value":"26"
+                  },
+                  {
+                     "description":"AST",
+                     "value":"6"
+                  }
+               ]
+            }
+         ],
+         "location":{
+            "venue":"Golden 1 Center",
+            "location":"Sacramento, CA"
+         }
+      }
+   ],
+   "date":"Friday, January 16, 2026"
+}

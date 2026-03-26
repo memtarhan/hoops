@@ -1,0 +1,275 @@
+{
+   "date":"Monday, January 19, 2026 ",
+   "schedule":[
+      {
+         "away_team":{
+            "id":"mil",
+            "name":"Milwaukee",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/mil"
+         },
+         "home_team":{
+            "id":"atl",
+            "name":"Atlanta",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/atl"
+         },
+         "game_id":"401809247",
+         "result":"MIL 112, ATL 110",
+         "leaders":[
+            {
+               "player_id":"3032977",
+               "player_name":"Giannis Antetokounmpo",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3032977",
+               "stat":"21 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"4278039",
+               "player_name":"Nickeil Alexander-Walker",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4278039",
+               "stat":"32 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"okc",
+            "name":"Oklahoma City",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/okc"
+         },
+         "home_team":{
+            "id":"cle",
+            "name":"Cleveland",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/cle"
+         },
+         "game_id":"401809248",
+         "result":"OKC 136, CLE 104",
+         "leaders":[
+            {
+               "player_id":"4278073",
+               "player_name":"Shai Gilgeous-Alexander",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4278073",
+               "stat":"30 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"3908809",
+               "player_name":"Donovan Mitchell",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3908809",
+               "stat":"19 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"lac",
+            "name":"LA",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/lac"
+         },
+         "home_team":{
+            "id":"wsh",
+            "name":"Washington",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/wsh"
+         },
+         "game_id":"401810463",
+         "result":"LAC 110, WSH 106",
+         "leaders":[
+            {
+               "player_id":"3992",
+               "player_name":"James Harden",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3992",
+               "stat":"36 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"5160992",
+               "player_name":"Alex Sarr",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/5160992",
+               "stat":"28 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"dal",
+            "name":"Dallas",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/dal"
+         },
+         "home_team":{
+            "id":"ny",
+            "name":"New York",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/ny"
+         },
+         "game_id":"401809249",
+         "result":"DAL 114, NY 97",
+         "leaders":[
+            {
+               "player_id":"4432582",
+               "player_name":"Max Christie",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4432582",
+               "stat":"26 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"3136195",
+               "player_name":"Karl-Anthony Towns",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3136195",
+               "stat":"22 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"utah",
+            "name":"Utah",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/utah"
+         },
+         "home_team":{
+            "id":"sa",
+            "name":"San Antonio",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/sa"
+         },
+         "game_id":"401810466",
+         "result":"SA 123, UTAH 110",
+         "leaders":[
+            {
+               "player_id":"5104157",
+               "player_name":"Victor Wembanyama",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/5104157",
+               "stat":"33 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"4433627",
+               "player_name":"Keyonte George",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4433627",
+               "stat":"30 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"ind",
+            "name":"Indiana",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/ind"
+         },
+         "home_team":{
+            "id":"phi",
+            "name":"Philadelphia",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phi"
+         },
+         "game_id":"401810464",
+         "result":"PHI 113, IND 104",
+         "leaders":[
+            {
+               "player_id":"3059318",
+               "player_name":"Joel Embiid",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3059318",
+               "stat":"30 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"4395712",
+               "player_name":"Andrew Nembhard",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4395712",
+               "stat":"25 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"phx",
+            "name":"Phoenix",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phx"
+         },
+         "home_team":{
+            "id":"bkn",
+            "name":"Brooklyn",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/bkn"
+         },
+         "game_id":"401810465",
+         "result":"PHX 126, BKN 117",
+         "leaders":[
+            {
+               "player_id":"3155526",
+               "player_name":"Dillon Brooks",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3155526",
+               "stat":"27 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"4278104",
+               "player_name":"Michael Porter Jr.",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4278104",
+               "stat":"23 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"bos",
+            "name":"Boston",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/bos"
+         },
+         "home_team":{
+            "id":"det",
+            "name":"Detroit",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/det"
+         },
+         "game_id":"401809250",
+         "result":"DET 104, BOS 103",
+         "leaders":[
+            {
+               "player_id":"6440",
+               "player_name":"Tobias Harris",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/6440",
+               "stat":"25 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"3917376",
+               "player_name":"Jaylen Brown",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3917376",
+               "stat":"32 Pts",
+               "status":"Loser High"
+            }
+         ]
+      },
+      {
+         "away_team":{
+            "id":"mia",
+            "name":"Miami",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/mia"
+         },
+         "home_team":{
+            "id":"gs",
+            "name":"Golden State",
+            "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/gs"
+         },
+         "game_id":"401810467",
+         "result":"GS 135, MIA 112",
+         "leaders":[
+            {
+               "player_id":"4709138",
+               "player_name":"Brandin Podziemski",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4709138",
+               "stat":"24 Pts",
+               "status":"Winner High"
+            },
+            {
+               "player_id":"2595516",
+               "player_name":"Norman Powell",
+               "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/2595516",
+               "stat":"21 Pts",
+               "status":"Loser High"
+            }
+         ]
+      }
+   ]
+}

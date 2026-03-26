@@ -1,0 +1,578 @@
+{
+   "players":{
+      "offensive_leaders":{
+         "title":"Offensive Leaders",
+         "stats":[
+            {
+               "title":"PTS",
+               "description":"Points",
+               "items":[
+                  {
+                     "id":"3945274",
+                     "name":"Luka Doncic",
+                     "description":"LAL",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3945274",
+                     "stat":"33.3",
+                     "rank":1
+                  },
+                  {
+                     "id":"4278073",
+                     "name":"Shai Gilgeous-Alexander",
+                     "description":"OKC",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4278073",
+                     "stat":"31.8",
+                     "rank":2
+                  },
+                  {
+                     "id":"4431678",
+                     "name":"Tyrese Maxey",
+                     "description":"PHI",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4431678",
+                     "stat":"30.3",
+                     "rank":3
+                  },
+                  {
+                     "id":"3917376",
+                     "name":"Jaylen Brown",
+                     "description":"BOS",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3917376",
+                     "stat":"29.7",
+                     "rank":4
+                  },
+                  {
+                     "id":"4594268",
+                     "name":"Anthony Edwards",
+                     "description":"MIN",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4594268",
+                     "stat":"29.6",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"AST",
+               "description":"Assists",
+               "items":[
+                  {
+                     "id":"3112335",
+                     "name":"Nikola Jokic",
+                     "description":"DEN",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3112335",
+                     "stat":"11.0",
+                     "rank":1
+                  },
+                  {
+                     "id":"4432166",
+                     "name":"Cade Cunningham",
+                     "description":"DET",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4432166",
+                     "stat":"9.6",
+                     "rank":2
+                  },
+                  {
+                     "id":"4871145",
+                     "name":"Josh Giddey",
+                     "description":"CHI",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871145",
+                     "stat":"9.0",
+                     "rank":3
+                  },
+                  {
+                     "id":"3945274",
+                     "name":"Luka Doncic",
+                     "description":"LAL",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3945274",
+                     "stat":"8.6",
+                     "rank":4
+                  },
+                  {
+                     "id":"3992",
+                     "name":"James Harden",
+                     "description":"LAC",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3992",
+                     "stat":"8.1",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"3PM",
+               "description":"3-Pointers Made",
+               "items":[
+                  {
+                     "id":"3975",
+                     "name":"Stephen Curry",
+                     "description":"GS",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3975",
+                     "stat":"4.5",
+                     "rank":1
+                  },
+                  {
+                     "id":"3908809",
+                     "name":"Donovan Mitchell",
+                     "description":"CLE",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3908809",
+                     "stat":"3.9",
+                     "rank":2
+                  },
+                  {
+                     "id":"4278104",
+                     "name":"Michael Porter Jr.",
+                     "description":"BKN",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4278104",
+                     "stat":"3.8",
+                     "rank":3
+                  },
+                  {
+                     "id":"4431678",
+                     "name":"Tyrese Maxey",
+                     "description":"PHI",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4431678",
+                     "stat":"3.7",
+                     "rank":4
+                  },
+                  {
+                     "id":"4066757",
+                     "name":"Sam Merrill",
+                     "description":"CLE",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4066757",
+                     "stat":"3.5",
+                     "rank":5
+                  }
+               ]
+            }
+         ]
+      },
+      "defensive_leaders":{
+         "title":"Defensive Leaders",
+         "stats":[
+            {
+               "title":"REB",
+               "description":"Rebounds",
+               "items":[
+                  {
+                     "id":"3112335",
+                     "name":"Nikola Jokic",
+                     "description":"DEN",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3112335",
+                     "stat":"12.2",
+                     "rank":1
+                  },
+                  {
+                     "id":"3136195",
+                     "name":"Karl-Anthony Towns",
+                     "description":"NY",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3136195",
+                     "stat":"11.5",
+                     "rank":2
+                  },
+                  {
+                     "id":"3032976",
+                     "name":"Rudy Gobert",
+                     "description":"MIN",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3032976",
+                     "stat":"11.4",
+                     "rank":3
+                  },
+                  {
+                     "id":"5105565",
+                     "name":"Donovan Clingan",
+                     "description":"POR",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/5105565",
+                     "stat":"10.9",
+                     "rank":4
+                  },
+                  {
+                     "id":"4017837",
+                     "name":"Ivica Zubac",
+                     "description":"LAC",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4017837",
+                     "stat":"10.8",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"BLK",
+               "description":"Blocks",
+               "items":[
+                  {
+                     "id":"5160992",
+                     "name":"Alex Sarr",
+                     "description":"WSH",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/5160992",
+                     "stat":"2.2",
+                     "rank":1
+                  },
+                  {
+                     "id":"4065731",
+                     "name":"Jay Huff",
+                     "description":"IND",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4065731",
+                     "stat":"2.1",
+                     "rank":2
+                  },
+                  {
+                     "id":"4432810",
+                     "name":"Isaiah Stewart",
+                     "description":"DET",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4432810",
+                     "stat":"2.0",
+                     "rank":3
+                  },
+                  {
+                     "id":"4433255",
+                     "name":"Chet Holmgren",
+                     "description":"OKC",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4433255",
+                     "stat":"2.0",
+                     "rank":4
+                  },
+                  {
+                     "id":"4432158",
+                     "name":"Evan Mobley",
+                     "description":"CLE",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4432158",
+                     "stat":"1.9",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"STL",
+               "description":"Steals",
+               "items":[
+                  {
+                     "id":"6450",
+                     "name":"Kawhi Leonard",
+                     "description":"LAC",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/6450",
+                     "stat":"2.2",
+                     "rank":1
+                  },
+                  {
+                     "id":"4683692",
+                     "name":"Cason Wallace",
+                     "description":"OKC",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4683692",
+                     "stat":"2.1",
+                     "rank":2
+                  },
+                  {
+                     "id":"4869342",
+                     "name":"Dyson Daniels",
+                     "description":"ATL",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4869342",
+                     "stat":"1.9",
+                     "rank":3
+                  },
+                  {
+                     "id":"4431678",
+                     "name":"Tyrese Maxey",
+                     "description":"PHI",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4431678",
+                     "stat":"1.9",
+                     "rank":4
+                  },
+                  {
+                     "id":"3934719",
+                     "name":"OG Anunoby",
+                     "description":"NY",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3934719",
+                     "stat":"1.7",
+                     "rank":5
+                  }
+               ]
+            }
+         ]
+      }
+   },
+   "teams":{
+      "offensive_leaders":{
+         "title":"Offensive Leaders",
+         "stats":[
+            {
+               "title":"PTS",
+               "description":"Points",
+               "items":[
+                  {
+                     "id":"den",
+                     "name":"Denver Nuggets",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/den",
+                     "stat":"121.7",
+                     "rank":1
+                  },
+                  {
+                     "id":"okc",
+                     "name":"Oklahoma City Thunder",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/okc",
+                     "stat":"121.1",
+                     "rank":2
+                  },
+                  {
+                     "id":"min",
+                     "name":"Minnesota Timberwolves",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/min",
+                     "stat":"120.0",
+                     "rank":3
+                  },
+                  {
+                     "id":"cle",
+                     "name":"Cleveland Cavaliers",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/cle",
+                     "stat":"120.0",
+                     "rank":4
+                  },
+                  {
+                     "id":"mia",
+                     "name":"Miami Heat",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/mia",
+                     "stat":"119.5",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"FG%",
+               "description":"Field Goal %",
+               "items":[
+                  {
+                     "id":"den",
+                     "name":"Denver Nuggets",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/den",
+                     "stat":"50.0",
+                     "rank":1
+                  },
+                  {
+                     "id":"lal",
+                     "name":"Los Angeles Lakers",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/lal",
+                     "stat":"49.6",
+                     "rank":2
+                  },
+                  {
+                     "id":"okc",
+                     "name":"Oklahoma City Thunder",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/okc",
+                     "stat":"49.0",
+                     "rank":3
+                  },
+                  {
+                     "id":"min",
+                     "name":"Minnesota Timberwolves",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/min",
+                     "stat":"48.5",
+                     "rank":4
+                  },
+                  {
+                     "id":"mil",
+                     "name":"Milwaukee Bucks",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/mil",
+                     "stat":"48.3",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"PTSDiff",
+               "description":"Points Differential",
+               "items":[
+                  {
+                     "id":"okc",
+                     "name":"Oklahoma City Thunder",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/okc",
+                     "stat":"+13.0",
+                     "rank":1
+                  },
+                  {
+                     "id":"det",
+                     "name":"Detroit Pistons",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/det",
+                     "stat":"+7.4",
+                     "rank":2
+                  },
+                  {
+                     "id":"bos",
+                     "name":"Boston Celtics",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/bos",
+                     "stat":"+6.9",
+                     "rank":3
+                  },
+                  {
+                     "id":"hou",
+                     "name":"Houston Rockets",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/hou",
+                     "stat":"+6.4",
+                     "rank":4
+                  },
+                  {
+                     "id":"min",
+                     "name":"Minnesota Timberwolves",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/min",
+                     "stat":"+5.3",
+                     "rank":5
+                  }
+               ]
+            }
+         ]
+      },
+      "defensive_leaders":{
+         "title":"Defensive Leaders",
+         "stats":[
+            {
+               "title":"PTS",
+               "description":"Points Allowed",
+               "items":[
+                  {
+                     "id":"okc",
+                     "name":"Oklahoma City Thunder",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/okc",
+                     "stat":"108.0",
+                     "rank":1
+                  },
+                  {
+                     "id":"bos",
+                     "name":"Boston Celtics",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/bos",
+                     "stat":"110.1",
+                     "rank":2
+                  },
+                  {
+                     "id":"det",
+                     "name":"Detroit Pistons",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/det",
+                     "stat":"110.3",
+                     "rank":3
+                  },
+                  {
+                     "id":"hou",
+                     "name":"Houston Rockets",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/hou",
+                     "stat":"110.7",
+                     "rank":4
+                  },
+                  {
+                     "id":"phx",
+                     "name":"Phoenix Suns",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/phx",
+                     "stat":"111.7",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"REB",
+               "description":"Rebounds",
+               "items":[
+                  {
+                     "id":"hou",
+                     "name":"Houston Rockets",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/hou",
+                     "stat":"49.2",
+                     "rank":1
+                  },
+                  {
+                     "id":"sa",
+                     "name":"San Antonio Spurs",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/sa",
+                     "stat":"46.7",
+                     "rank":2
+                  },
+                  {
+                     "id":"det",
+                     "name":"Detroit Pistons",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/det",
+                     "stat":"46.4",
+                     "rank":3
+                  },
+                  {
+                     "id":"mem",
+                     "name":"Memphis Grizzlies",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/mem",
+                     "stat":"46.3",
+                     "rank":4
+                  },
+                  {
+                     "id":"ny",
+                     "name":"New York Knicks",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/ny",
+                     "stat":"45.8",
+                     "rank":5
+                  }
+               ]
+            },
+            {
+               "title":"BLK",
+               "description":"Blocks",
+               "items":[
+                  {
+                     "id":"det",
+                     "name":"Detroit Pistons",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/det",
+                     "stat":"6.7",
+                     "rank":1
+                  },
+                  {
+                     "id":"phi",
+                     "name":"Philadelphia 76ers",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/phi",
+                     "stat":"6.2",
+                     "rank":2
+                  },
+                  {
+                     "id":"wsh",
+                     "name":"Washington Wizards",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/wsh",
+                     "stat":"6.0",
+                     "rank":3
+                  },
+                  {
+                     "id":"okc",
+                     "name":"Oklahoma City Thunder",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/okc",
+                     "stat":"5.9",
+                     "rank":4
+                  },
+                  {
+                     "id":"dal",
+                     "name":"Dallas Mavericks",
+                     "description":"",
+                     "photo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_128/v1/hoops/nba/teams/logos/dal",
+                     "stat":"5.7",
+                     "rank":5
+                  }
+               ]
+            }
+         ]
+      }
+   }
+}

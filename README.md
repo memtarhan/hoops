@@ -1,2 +1,2 @@
-# hoops
-All about Hoops
+# Hoops-iOS
+Hoops iOS (SwiftUI)

@@ -1,0 +1,251 @@
+{
+   "team":{
+      "short_name":"Rockets",
+      "full_name":"Houston Rockets",
+      "record":"26-15",
+      "seat":"2nd in Southwest Division",
+      "short_name_identifier":"hou",
+      "long_name_identifier":"houston-rockets",
+      "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/logos/hou"
+   },
+   "schedule":{
+      "title":"2025-26 Schedule",
+      "subtitle":"Regular Season",
+      "games":[
+         {
+            "game_id":"401810483",
+            "opponent":{
+               "name":"Philadelphia 76ers",
+               "short_name":"76ers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phi"
+            },
+            "is_home_game":false,
+            "date":{
+               "date":"1/22",
+               "time":"7:00 pm"
+            }
+         },
+         {
+            "game_id":"401810470",
+            "opponent":{
+               "name":"San Antonio Spurs",
+               "short_name":"Spurs",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/sa"
+            },
+            "is_home_game":true,
+            "result":"win",
+            "score":"111-106"
+         },
+         {
+            "game_id":"401810459",
+            "opponent":{
+               "name":"New Orleans Pelicans",
+               "short_name":"Pelicans",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/no"
+            },
+            "is_home_game":true,
+            "result":"win",
+            "score":"119-110"
+         },
+         {
+            "game_id":"401810446",
+            "opponent":{
+               "name":"Minnesota Timberwolves",
+               "short_name":"Timberwolves",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/min"
+            },
+            "is_home_game":true,
+            "result":"win",
+            "score":"110-105"
+         },
+         {
+            "game_id":"401810436",
+            "opponent":{
+               "name":"Oklahoma City Thunder",
+               "short_name":"Thunder",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/okc"
+            },
+            "is_home_game":true,
+            "result":"loss",
+            "score":"111-91"
+         },
+         {
+            "game_id":"401810420",
+            "opponent":{
+               "name":"Chicago Bulls",
+               "short_name":"Bulls",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/chi"
+            },
+            "is_home_game":true,
+            "result":"win",
+            "score":"119-113"
+         },
+         {
+            "game_id":"401810412",
+            "opponent":{
+               "name":"Sacramento Kings",
+               "short_name":"Kings",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/sac"
+            },
+            "is_home_game":false,
+            "result":"loss",
+            "score":"111-98"
+         },
+         {
+            "game_id":"401810395",
+            "opponent":{
+               "name":"Portland Trail Blazers",
+               "short_name":"Trail Blazers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/por"
+            },
+            "is_home_game":false,
+            "result":"loss",
+            "score":"111-105"
+         },
+         {
+            "game_id":"401810382",
+            "opponent":{
+               "name":"Portland Trail Blazers",
+               "short_name":"Trail Blazers",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/por"
+            },
+            "is_home_game":false,
+            "result":"loss",
+            "score":"103-102"
+         },
+         {
+            "game_id":"401810360",
+            "opponent":{
+               "name":"Phoenix Suns",
+               "short_name":"Suns",
+               "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phx"
+            },
+            "is_home_game":true,
+            "result":"win",
+            "score":"100-97"
+         }
+      ]
+   },
+   "team_stats":{
+      "title":"2025-26 Team Stats",
+      "stats":[
+         {
+            "description":"Points Per Game",
+            "value":"117.1"
+         },
+         {
+            "description":"Rebounds Per Game",
+            "value":"49.2"
+         },
+         {
+            "description":"Assists Per Game",
+            "value":"24.7"
+         }
+      ]
+   },
+   "stat_leaders":[
+      {
+         "stat_description":"Points",
+         "stat_value":"26.1",
+         "player_name":"Kevin Durant",
+         "player_position":"F",
+         "player_id":"3202",
+         "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/3202"
+      },
+      {
+         "stat_description":"Rebounds",
+         "stat_value":"9.2",
+         "player_name":"Alperen Sengun",
+         "player_position":"C",
+         "player_id":"4871144",
+         "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871144"
+      },
+      {
+         "stat_description":"Assists",
+         "stat_value":"6.3",
+         "player_name":"Alperen Sengun",
+         "player_position":"C",
+         "player_id":"4871144",
+         "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871144"
+      },
+      {
+         "stat_description":"Steals",
+         "stat_value":"1.5",
+         "player_name":"Alperen Sengun",
+         "player_position":"C",
+         "player_id":"4871144",
+         "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871144"
+      },
+      {
+         "stat_description":"Blocks",
+         "stat_value":"1.0",
+         "player_name":"Alperen Sengun",
+         "player_position":"C",
+         "player_id":"4871144",
+         "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/4871144"
+      }
+   ],
+   "injuries":[
+      {
+         "player_id":"2991235",
+         "player_name":"Steven Adams",
+         "player_number":12,
+         "player_position":"C",
+         "player_headshot":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_256/v1/hoops/nba/teams/players/headshots/2991235",
+         "player_status":"Out"
+      }
+   ],
+   "standings":{
+      "title":"2025-26 Southwest Standings",
+      "headers":[
+         "Team",
+         "W",
+         "L",
+         "PCT",
+         "GB",
+         "STRK"
+      ],
+      "standings":[
+         [
+            "San Antonio",
+            "30",
+            "14",
+            ".682",
+            "-",
+            "L1"
+         ],
+         [
+            "Houston",
+            "26",
+            "15",
+            ".634",
+            "2.5",
+            "W3"
+         ],
+         [
+            "Memphis",
+            "18",
+            "23",
+            ".439",
+            "10.5",
+            "W1"
+         ],
+         [
+            "Dallas",
+            "18",
+            "26",
+            ".409",
+            "12",
+            "W3"
+         ],
+         [
+            "New Orleans",
+            "10",
+            "35",
+            ".222",
+            "20.5",
+            "L2"
+         ]
+      ]
+   }
+}

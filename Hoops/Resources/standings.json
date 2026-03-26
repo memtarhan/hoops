@@ -1,0 +1,2264 @@
+{
+   "response":[
+      {
+         "title":"Eastern Conference",
+         "standings":[
+            {
+               "team":{
+                  "id":"det",
+                  "name":"Pistons",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/det",
+                  "seat":1
+               },
+               "stats":[
+                  {
+                     "value":"28",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"10",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".737",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"-",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"14-4",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"13-6",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"7-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"20-6",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"117.8",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"111.2",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+6.6",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"6-4",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"ny",
+                  "name":"Knicks",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/ny",
+                  "seat":2
+               },
+               "stats":[
+                  {
+                     "value":"25",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"14",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".641",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"3.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"16-4",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"8-10",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"5-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"18-11",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"119.5",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"114.9",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+4.6",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"bos",
+                  "name":"Celtics",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/bos",
+                  "seat":3
+               },
+               "stats":[
+                  {
+                     "value":"24",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"14",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".632",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"4",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"12-7",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"12-7",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"6-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"17-8",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"117.2",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"110.4",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+6.8",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"7-3",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"tor",
+                  "name":"Raptors",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/tor",
+                  "seat":4
+               },
+               "stats":[
+                  {
+                     "value":"24",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"16",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".600",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"13-8",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"11-8",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-7",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"21-11",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"114.2",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"112.3",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+1.9",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"7-3",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"phi",
+                  "name":"76ers",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phi",
+                  "seat":5
+               },
+               "stats":[
+                  {
+                     "value":"21",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"16",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".568",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"6.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"10-9",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"11-7",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"7-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"16-13",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"117.2",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"115.5",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+1.7",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"orl",
+                  "name":"Magic",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/orl",
+                  "seat":6
+               },
+               "stats":[
+                  {
+                     "value":"22",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"18",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".550",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"7",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"13-6",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"9-11",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"5-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"15-14",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"116.2",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"115.0",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+1.2",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"cle",
+                  "name":"Cavaliers",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/cle",
+                  "seat":7
+               },
+               "stats":[
+                  {
+                     "value":"22",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"18",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".550",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"7",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"14-9",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"8-9",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"7-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"14-13",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"119.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"117.6",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+2.3",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"6-4",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"mia",
+                  "name":"Heat",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/mia",
+                  "seat":8
+               },
+               "stats":[
+                  {
+                     "value":"20",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"19",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".513",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"8.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"13-6",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"7-13",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"3-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"12-11",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"119.4",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"117.7",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+1.7",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"atl",
+                  "name":"Hawks",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/atl",
+                  "seat":9
+               },
+               "stats":[
+                  {
+                     "value":"20",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"21",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".488",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"9.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"7-11",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"13-10",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"10-15",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"118.4",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"118.4",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"0.0",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"chi",
+                  "name":"Bulls",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/chi",
+                  "seat":10
+               },
+               "stats":[
+                  {
+                     "value":"18",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"20",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".474",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"10",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"11-9",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"7-11",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"3-7",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"13-14",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"117.3",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"120.8",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-3.5",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"mil",
+                  "name":"Bucks",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/mil",
+                  "seat":11
+               },
+               "stats":[
+                  {
+                     "value":"17",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"22",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".436",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"11.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"9-9",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"8-13",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"5-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"13-14",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"112.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"115.1",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-2.2",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"6-4",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"cha",
+                  "name":"Hornets",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/cha",
+                  "seat":12
+               },
+               "stats":[
+                  {
+                     "value":"14",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"25",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".359",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"14.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"7-12",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"7-13",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"11-18",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"116.3",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"116.6",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-0.3",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"bkn",
+                  "name":"Nets",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/bkn",
+                  "seat":13
+               },
+               "stats":[
+                  {
+                     "value":"11",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"25",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".306",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"16",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"5-15",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"6-10",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"3-7",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"8-16",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"108.8",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"113.9",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-5.1",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"4-6",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"wsh",
+                  "name":"Wizards",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/wsh",
+                  "seat":14
+               },
+               "stats":[
+                  {
+                     "value":"10",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"28",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".263",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"18",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"6-13",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"4-15",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"2-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"7-18",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"112.8",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"124.0",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-11.2",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"ind",
+                  "name":"Pacers",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/ind",
+                  "seat":15
+               },
+               "stats":[
+                  {
+                     "value":"8",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"31",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".205",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"20.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"6-15",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"2-16",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"2-7",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"6-19",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"111.2",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"119.0",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-7.8",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W2",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"2-8",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "title":"Western Conference",
+         "standings":[
+            {
+               "team":{
+                  "id":"okc",
+                  "name":"Thunder",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/okc",
+                  "seat":1
+               },
+               "stats":[
+                  {
+                     "value":"33",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"7",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".825",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"-",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"19-2",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"14-4",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"7-2",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"26-6",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"121.4",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"108.4",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+13.0",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"7-3",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"sa",
+                  "name":"Spurs",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/sa",
+                  "seat":2
+               },
+               "stats":[
+                  {
+                     "value":"27",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"12",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".692",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"5.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"13-5",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"13-7",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"7-1",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"15-10",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"118.1",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"112.6",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+5.5",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"den",
+                  "name":"Nuggets",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/den",
+                  "seat":3
+               },
+               "stats":[
+                  {
+                     "value":"26",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"13",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".667",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"6.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"11-6",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"15-7",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-1",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"16-7",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"122.7",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"117.5",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+5.2",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"min",
+                  "name":"Timberwolves",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/min",
+                  "seat":4
+               },
+               "stats":[
+                  {
+                     "value":"26",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"14",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".650",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"7",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"15-6",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"11-8",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"14-10",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"119.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"114.8",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+5.1",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"6-4",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"lal",
+                  "name":"Lakers",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/lal",
+                  "seat":5
+               },
+               "stats":[
+                  {
+                     "value":"23",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"13",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".639",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"8",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"10-7",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"13-6",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"18-9",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"115.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"116.2",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-0.3",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L2",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"4-6",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"phx",
+                  "name":"Suns",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/phx",
+                  "seat":6
+               },
+               "stats":[
+                  {
+                     "value":"24",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"15",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".615",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"8.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"14-5",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"10-10",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"8-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"20-13",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"114.7",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"111.8",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+2.9",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"8-2",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"hou",
+                  "name":"Rockets",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/hou",
+                  "seat":7
+               },
+               "stats":[
+                  {
+                     "value":"22",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"14",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".611",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"9",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"11-2",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"11-12",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"2-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"12-13",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"117.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"110.8",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+7.1",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L3",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"5-5",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"gs",
+                  "name":"Warriors",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/gs",
+                  "seat":8
+               },
+               "stats":[
+                  {
+                     "value":"21",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"19",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".525",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"12",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"13-6",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"8-13",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"5-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"14-12",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"115.4",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"113.6",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"+1.8",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"6-4",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"por",
+                  "name":"Trail Blazers",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/por",
+                  "seat":9
+               },
+               "stats":[
+                  {
+                     "value":"19",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"21",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".475",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"14",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"10-10",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"9-11",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"16-13",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"116.3",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"118.9",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-2.5",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"7-3",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"mem",
+                  "name":"Grizzlies",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/mem",
+                  "seat":10
+               },
+               "stats":[
+                  {
+                     "value":"17",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"22",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".436",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"15.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"9-11",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"8-11",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"5-3",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"14-13",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"114.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"116.2",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-1.3",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"4-6",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"lac",
+                  "name":"Clippers",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/lac",
+                  "seat":11
+               },
+               "stats":[
+                  {
+                     "value":"15",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"23",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".395",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"17",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"9-9",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"6-14",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"4-4",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"10-14",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"111.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"113.6",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-1.7",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W2",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"8-2",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"dal",
+                  "name":"Mavericks",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/dal",
+                  "seat":12
+               },
+               "stats":[
+                  {
+                     "value":"14",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"25",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".359",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"18.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"10-10",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"4-14",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"3-6",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"8-17",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"113.0",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"117.1",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-4.1",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L2",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"3-7",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"utah",
+                  "name":"Jazz",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/utah",
+                  "seat":13
+               },
+               "stats":[
+                  {
+                     "value":"13",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"25",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".342",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"19",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"9-12",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"4-13",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"0-8",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"8-18",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"119.0",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"127.3",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-8.3",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"3-7",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"sac",
+                  "name":"Kings",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/sac",
+                  "seat":14
+               },
+               "stats":[
+                  {
+                     "value":"9",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"30",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".231",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"23.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"6-13",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"3-17",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"1-7",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"7-24",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"109.8",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"121.4",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-11.6",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"W1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"2-8",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            },
+            {
+               "team":{
+                  "id":"no",
+                  "name":"Pelicans",
+                  "logo":"https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto,w_64/v1/hoops/nba/teams/logos/no",
+                  "seat":15
+               },
+               "stats":[
+                  {
+                     "value":"9",
+                     "title":"W",
+                     "description":"Wins"
+                  },
+                  {
+                     "value":"32",
+                     "title":"L",
+                     "description":"Losses"
+                  },
+                  {
+                     "value":".220",
+                     "title":"PCT",
+                     "description":"Winning Percentage"
+                  },
+                  {
+                     "value":"24.5",
+                     "title":"GB",
+                     "description":"Games Back"
+                  },
+                  {
+                     "value":"6-17",
+                     "title":"HOME",
+                     "description":"Home Record"
+                  },
+                  {
+                     "value":"3-15",
+                     "title":"AWAY",
+                     "description":"Away Record"
+                  },
+                  {
+                     "value":"3-6",
+                     "title":"DIV",
+                     "description":"Division Record"
+                  },
+                  {
+                     "value":"4-23",
+                     "title":"CONF",
+                     "description":"Conference Record"
+                  },
+                  {
+                     "value":"114.9",
+                     "title":"PPG",
+                     "description":"Points Per Game"
+                  },
+                  {
+                     "value":"122.4",
+                     "title":"OPP PPG",
+                     "description":"Opponent Points Per Game"
+                  },
+                  {
+                     "value":"-7.5",
+                     "title":"DIFF",
+                     "description":"Average Point Differential"
+                  },
+                  {
+                     "value":"L1",
+                     "title":"STRK",
+                     "description":"Current Streak"
+                  },
+                  {
+                     "value":"1-9",
+                     "title":"L10",
+                     "description":"Record last 10 games"
+                  }
+               ]
+            }
+         ]
+      }
+   ]
+}

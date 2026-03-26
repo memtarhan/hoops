@@ -1,0 +1,210 @@
+{
+  "scores": [
+    {
+      "home_team": {
+        "team_name": "Boston",
+        "team_short_name": "BOS",
+        "team_score": 114,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/boston",
+        "team_status": "loser",
+        "period_scores": [
+          25,
+          33,
+          24,
+          32
+        ]
+      },
+      "away_team": {
+        "team_name": "Philadelphia",
+        "team_short_name": "PHI",
+        "team_score": 118,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/philadelphia",
+        "team_status": "winner",
+        "period_scores": [
+          30,
+          36,
+          16,
+          36
+        ]
+      },
+      "stats": [
+        {
+          "type": "PTS",
+          "player": "T. Maxey-PHI",
+          "value": "33"
+        },
+        {
+          "type": "TRB",
+          "player": "J. Tatum-BOS",
+          "value": "15"
+        }
+      ],
+      "color": "#006BB6"
+    },
+    {
+      "home_team": {
+        "team_name": "Dallas",
+        "team_short_name": "DAL",
+        "team_score": 99,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/dallas",
+        "team_status": "loser",
+        "period_scores": [
+          24,
+          16,
+          28,
+          31
+        ]
+      },
+      "away_team": {
+        "team_name": "Minnesota",
+        "team_short_name": "MIN",
+        "team_score": 105,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/minnesota",
+        "team_status": "winner",
+        "period_scores": [
+          26,
+          31,
+          33,
+          15
+        ]
+      },
+      "stats": [
+        {
+          "type": "PTS",
+          "player": "K. Irving-DAL",
+          "value": "39"
+        },
+        {
+          "type": "TRB",
+          "player": "3 tied",
+          "value": "10"
+        }
+      ],
+      "color": "#0C2340"
+    },
+    {
+      "home_team": {
+        "team_name": "Golden State",
+        "team_short_name": "GSW",
+        "team_score": 113,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/golden_state",
+        "team_status": "loser",
+        "period_scores": [
+          23,
+          29,
+          24,
+          37
+        ]
+      },
+      "away_team": {
+        "team_name": "LA Lakers",
+        "team_short_name": "LAL",
+        "team_score": 115,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/la_lakers",
+        "team_status": "winner",
+        "period_scores": [
+          23,
+          32,
+          29,
+          31
+        ]
+      },
+      "stats": [
+        {
+          "type": "PTS",
+          "player": "S. Curry-GSW",
+          "value": "38"
+        },
+        {
+          "type": "TRB",
+          "player": "A. Wiggins-GSW",
+          "value": "12"
+        }
+      ],
+      "color": "#000000"
+    },
+    {
+      "home_team": {
+        "team_name": "New York",
+        "team_short_name": "NYK",
+        "team_score": 117,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/new_york",
+        "team_status": "winner",
+        "period_scores": [
+          28,
+          23,
+          37,
+          29
+        ]
+      },
+      "away_team": {
+        "team_name": "San Antonio",
+        "team_short_name": "SAS",
+        "team_score": 114,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/san_antonio",
+        "team_status": "loser",
+        "period_scores": [
+          27,
+          31,
+          25,
+          31
+        ]
+      },
+      "stats": [
+        {
+          "type": "PTS",
+          "player": "V. Wembanyama-SAS",
+          "value": "42"
+        },
+        {
+          "type": "TRB",
+          "player": "V. Wembanyama-SAS",
+          "value": "18"
+        }
+      ],
+      "color": "#006BB6"
+    },
+    {
+      "home_team": {
+        "team_name": "Phoenix",
+        "team_short_name": "PHO",
+        "team_score": 110,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/phoenix",
+        "team_status": "winner",
+        "period_scores": [
+          38,
+          20,
+          27,
+          25
+        ]
+      },
+      "away_team": {
+        "team_name": "Denver",
+        "team_short_name": "DEN",
+        "team_score": 100,
+        "team_logo": "https://res.cloudinary.com/ddgiuyzh1/image/upload/f_auto,q_auto/v1/nba/teams/logos/denver",
+        "team_status": "loser",
+        "period_scores": [
+          34,
+          22,
+          22,
+          22
+        ]
+      },
+      "stats": [
+        {
+          "type": "PTS",
+          "player": "2 tied",
+          "value": "27"
+        },
+        {
+          "type": "TRB",
+          "player": "N. Jokić-DEN",
+          "value": "15"
+        }
+      ],
+      "color": "#1D1160"
+    }
+  ],
+  "date": "December 25, 2024"
+}
